@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>JaBook · индекс аудиокниг</title>
+<style>
+:root {
+  --bg: #f6f7fb; --surface: #ffffff; --text: #171a22; --muted: #5d6475; --line: #e3e6ee;
+  --accent: #4f5fd6; --accent2: #9b5de5; --bar: #e9ebf5;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1117; --surface: #181b24; --text: #eceef4; --muted: #9aa1b2; --line: #262a36;
+          --accent: #8c9bff; --accent2: #c79bff; --bar: #232736; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+       background: var(--bg); color: var(--text); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px 48px; }
+header { padding: 56px 0 32px; }
+.badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px;
+         background: var(--surface); border: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #2fb36d; box-shadow: 0 0 0 4px #2fb36d33; }
+h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 20px 0 12px; letter-spacing: -0.02em;
+     background: linear-gradient(120deg, var(--accent), var(--accent2)); -webkit-background-clip: text;
+     background-clip: text; color: transparent; }
+.lead { color: var(--muted); max-width: 640px; margin: 0; font-size: 18px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 8px 0 36px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px; }
+.stat b { display: block; font-size: 30px; letter-spacing: -0.01em; }
+.stat span { color: var(--muted); font-size: 14px; }
+h2 { font-size: 22px; margin: 0 0 14px; }
+.forums { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.forum { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; }
+.forum .name { overflow-wrap: anywhere; }
+.forum .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar { grid-column: 1 / -1; height: 6px; border-radius: 99px; background: var(--bar); overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+section { margin-bottom: 28px; }
+.files a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; color: var(--text);
+           text-decoration: none; border-top: 1px solid var(--line); }
+.files a:first-of-type { border-top: 0; }
+.files a:hover { color: var(--accent); }
+code { font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: 14px; }
+@media (max-width: 520px) { header { padding-top: 36px; } .card { padding: 16px; border-radius: 16px; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .stat b { font-size: 26px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="badge"><span class="dot"></span>Обновлено <time datetime="2026-12-19T17:25:59+00:00" title="2026-12-19 17:25 UTC">2026-12-19 17:25 UTC</time></span>
+  <h1>Индекс аудиокниг JaBook</h1>
+  <p class="lead">Ежедневный снимок раздач аудиокниг из публичного API RuTracker. Приложение скачивает один
+  компактный файл вместо обхода сотен страниц форума и сразу знает, какие раздачи живы и сколько у них сидов.</p>
+</header>
+<div class="stats">
+  <div class="card stat"><b>104 943</b><span>раздач</span></div>
+  <div class="card stat"><b>25</b><span>разделов</span></div>
+  <div class="card stat"><b>48.1 ТБ</b><span>общий объём</span></div>
+  <div class="card stat"><b>306</b><span>новых за 7 дней</span></div>
+</div>
+<section class="card">
+  <h2>Разделы</h2>
+  <ul class="forums"><li class="forum"><span class="name">Российская фантастика, фэнтези, мистика, ужасы, фанфики</span><span class="n">21 137</span><span class="bar"><i style="width:100%"></i></span></li><li class="forum"><span class="name">Любовно-фантастический роман</span><span class="n">11 002</span><span class="bar"><i style="width:52%"></i></span></li><li class="forum"><span class="name">Русская литература</span><span class="n">8 918</span><span class="bar"><i style="width:42%"></i></span></li><li class="forum"><span class="name">Зарубежная литература</span><span class="n">8 345</span><span class="bar"><i style="width:39%"></i></span></li><li class="forum"><span class="name">Современные любовные романы</span><span class="n">7 984</span><span class="bar"><i style="width:38%"></i></span></li><li class="forum"><span class="name">Российские детективы, приключения, триллеры, боевики</span><span class="n">7 080</span><span class="bar"><i style="width:33%"></i></span></li><li class="forum"><span class="name">Зарубежные детективы, приключения, триллеры, боевики</span><span class="n">6 653</span><span class="bar"><i style="width:31%"></i></span></li><li class="forum"><span class="name">Зарубежная фантастика, фэнтези, мистика, ужасы, фанфики</span><span class="n">6 014</span><span class="bar"><i style="width:28%"></i></span></li><li class="forum"><span class="name">Детская литература</span><span class="n">5 428</span><span class="bar"><i style="width:26%"></i></span></li><li class="forum"><span class="name">История, культурология, философия</span><span class="n">3 385</span><span class="bar"><i style="width:16%"></i></span></li><li class="forum"><span class="name">Радиоспектакли и литературные чтения</span><span class="n">3 023</span><span class="bar"><i style="width:14%"></i></span></li><li class="forum"><span class="name">Биографии и мемуары</span><span class="n">2 768</span><span class="bar"><i style="width:13%"></i></span></li><li class="forum"><span class="name">Разное</span><span class="n">2 490</span><span class="bar"><i style="width:12%"></i></span></li><li class="forum"><span class="name">Учебная и научно-популярная литература</span><span class="n">2 398</span><span class="bar"><i style="width:11%"></i></span></li><li class="forum"><span class="name">Православие</span><span class="n">1 460</span><span class="bar"><i style="width:7%"></i></span></li><li class="forum"><span class="name">Азиатская подростковая литература, ранобэ, веб-новеллы</span><span class="n">1 185</span><span class="bar"><i style="width:6%"></i></span></li><li class="forum"><span class="name">Нетрадиционные религиозно-философские учения</span><span class="n">1 018</span><span class="bar"><i style="width:5%"></i></span></li><li class="forum"><span class="name">Бизнес</span><span class="n">998</span><span class="bar"><i style="width:5%"></i></span></li><li class="forum"><span class="name">Сборники/разное Фантастика, фэнтези, мистика, ужасы, фанфики</span><span class="n">780</span><span class="bar"><i style="width:4%"></i></span></li><li class="forum"><span class="name">Книги по медицине</span><span class="n">694</span><span class="bar"><i style="width:3%"></i></span></li><li class="forum"><span class="name">Поэзия</span><span class="n">674</span><span class="bar"><i style="width:3%"></i></span></li><li class="forum"><span class="name">lossless-аудиокниги</span><span class="n">570</span><span class="bar"><i style="width:3%"></i></span></li><li class="forum"><span class="name">Другие традиционные религии</span><span class="n">440</span><span class="bar"><i style="width:2%"></i></span></li><li class="forum"><span class="name">Некондиционные раздачи</span><span class="n">416</span><span class="bar"><i style="width:2%"></i></span></li><li class="forum"><span class="name">Ислам</span><span class="n">83</span><span class="bar"><i style="width:2%"></i></span></li></ul>
+</section>
+<section class="card files">
+  <h2>Файлы</h2>
+  <a href="manifest.json"><span>manifest.json</span><code>описание снимка</code></a>
+  <a href="index.tsv.gz"><span>index.tsv.gz</span><code>8.5 МБ · sha256 5a8c96a5b588…</code></a>
+</section>
+<footer>Формат v1 · с названиями 104 725 · с обложками 58 293 · Собирается GitHub Actions каждый день.</footer>
+</div>
+<script>
+// Relative "updated" time in the reader's locale; the UTC timestamp stays as the fallback/tooltip.
+const t = document.querySelector("time"), d = new Date(t.dateTime), mins = Math.round((Date.now() - d) / 60000);
+const rtf = new Intl.RelativeTimeFormat("ru", { numeric: "auto" });
+t.textContent = mins < 60 ? rtf.format(-mins, "minute") : mins < 1440 ? rtf.format(-Math.round(mins / 60), "hour")
+  : rtf.format(-Math.round(mins / 1440), "day");
+</script>
+</body>
+</html>
