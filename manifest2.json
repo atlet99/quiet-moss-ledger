@@ -1,0 +1,768 @@
+{
+ "v": 2,
+ "generated": 1798311365,
+ "count": 105160,
+ "forums": {
+  "574": "Радиоспектакли и литературные чтения",
+  "1036": "Биографии и мемуары",
+  "400": "История, культурология, философия",
+  "2388": "Зарубежная фантастика, фэнтези, мистика, ужасы, фанфики",
+  "2387": "Российская фантастика, фэнтези, мистика, ужасы, фанфики",
+  "661": "Любовно-фантастический роман",
+  "2348": "Сборники/разное Фантастика, фэнтези, мистика, ужасы, фанфики",
+  "695": "Поэзия",
+  "399": "Зарубежная литература",
+  "402": "Русская литература",
+  "467": "Современные любовные романы",
+  "490": "Детская литература",
+  "499": "Зарубежные детективы, приключения, триллеры, боевики",
+  "2137": "Российские детективы, приключения, триллеры, боевики",
+  "2127": "Азиатская подростковая литература, ранобэ, веб-новеллы",
+  "2325": "Православие",
+  "2342": "Ислам",
+  "530": "Другие традиционные религии",
+  "2152": "Нетрадиционные религиозно-философские учения",
+  "1350": "Книги по медицине",
+  "403": "Учебная и научно-популярная литература",
+  "1279": "lossless-аудиокниги",
+  "716": "Бизнес",
+  "2165": "Разное",
+  "401": "Некондиционные раздачи",
+  "r11": "Rutor: аудиокниги"
+ },
+ "dump": {
+  "hash": "C185948CD6B17B346C6D9D7B645B2F04F59101DC",
+  "reg_time": 1798259931,
+  "meta_version": 2
+ },
+ "stats_fields": [
+  "topic_id",
+  "forum_id",
+  "seeders",
+  "leechers",
+  "reg_time",
+  "size",
+  "info_hash",
+  "title"
+ ],
+ "meta_fields": [
+  "topic_id",
+  "title",
+  "poster_url",
+  "description"
+ ],
+ "covers_fields": [
+  "topic_id",
+  "cover_url",
+  "source",
+  "checked"
+ ],
+ "details_fields": [
+  "topic_id",
+  "description",
+  "narrator",
+  "duration",
+  "year",
+  "genre",
+  "catalog_url",
+  "cover_url",
+  "checked"
+ ],
+ "shards": [
+  {
+   "forum": "574",
+   "stats": {
+    "file": "s/574.tsv.gz",
+    "sha256": "aa8efac890eb2494a6c000f7d752841d5fed8fe8a03cf34e7d7c93b2bebf1049",
+    "size": 284513,
+    "count": 3023
+   },
+   "meta": {
+    "file": "m/574.tsv.gz",
+    "sha256": "72dc8e5d1f2ab263f3fd27432b60d62b68a646633bb17e2010141c683d0e8f9e",
+    "size": 990809,
+    "count": 3022
+   },
+   "covers": {
+    "file": "c/574.tsv.gz",
+    "sha256": "e31b8592f27499b7c23fb9d813539d103c43a7ee766614b7eeb21fc0a7fa0c89",
+    "size": 72831,
+    "count": 2515
+   },
+   "details": {
+    "file": "d/574.tsv.gz",
+    "sha256": "5c185cd0a209777a3e513867a788e761bf9a8aeaeb6c3dccf4341651477b42e4",
+    "size": 832262,
+    "count": 3017
+   }
+  },
+  {
+   "forum": "1036",
+   "stats": {
+    "file": "s/1036.tsv.gz",
+    "sha256": "8abf71dda7c7d9c71b49066254bce3225cdc45751f7c39a6dc460eae6e2454ac",
+    "size": 235551,
+    "count": 2770
+   },
+   "meta": {
+    "file": "m/1036.tsv.gz",
+    "sha256": "80b36c89915de1117da1d1d9827b0cee1378c21aeb23d70b0629fc6f192b5e49",
+    "size": 959205,
+    "count": 2770
+   },
+   "covers": {
+    "file": "c/1036.tsv.gz",
+    "sha256": "300831d703a46cd8301c7a310a0b2d95eac5f8e6e062d5a1e7e1900ba40fdbe2",
+    "size": 71495,
+    "count": 2424
+   },
+   "details": {
+    "file": "d/1036.tsv.gz",
+    "sha256": "aa3074da75c03b9b2fb620c5359e29a5e3a7e10651ddf3ab61c509c657dbb6f6",
+    "size": 828369,
+    "count": 2770
+   }
+  },
+  {
+   "forum": "400",
+   "stats": {
+    "file": "s/400.tsv.gz",
+    "sha256": "4927ece123d95e61068fdc7de04653a853739a72d5d78f6c34f741bd03528ab6",
+    "size": 288990,
+    "count": 3388
+   },
+   "meta": {
+    "file": "m/400.tsv.gz",
+    "sha256": "3dea265c844ae080f769a878817033eddb6dadb46513254da6e5941580004c39",
+    "size": 1077484,
+    "count": 3384
+   },
+   "covers": {
+    "file": "c/400.tsv.gz",
+    "sha256": "1fc28b54b3f522ad75122f5e9b2ce7059b6654c10ad62b24be9db3e23926b88b",
+    "size": 92588,
+    "count": 3138
+   },
+   "details": {
+    "file": "d/400.tsv.gz",
+    "sha256": "d8f3411530b9263752e06aa82f4d58791ab6ec3d1e86664055e10145dd03fd30",
+    "size": 926914,
+    "count": 3384
+   }
+  },
+  {
+   "forum": "2388",
+   "stats": {
+    "file": "s/2388.tsv.gz",
+    "sha256": "a256db7572debb7ce571c395294690e222aadddf1c75d2e84f292bd7e4553446",
+    "size": 467999,
+    "count": 6025
+   },
+   "meta": {
+    "file": "m/2388.tsv.gz",
+    "sha256": "a9b0fda1ffaf6839832ad0966959e2c1de5f46fddf426265692b608c16c58b64",
+    "size": 1991240,
+    "count": 6025
+   },
+   "covers": {
+    "file": "c/2388.tsv.gz",
+    "sha256": "8df48a1e70e7f8406fa179b9bb0b7cb88f2458ba3401480e304aa9b966fd0702",
+    "size": 161684,
+    "count": 5502
+   },
+   "details": {
+    "file": "d/2388.tsv.gz",
+    "sha256": "dca4d49c310eab3f0a0bbb9e4b8bc37bef4d512204e4249e4d72cf4039b4f50d",
+    "size": 1699655,
+    "count": 6022
+   }
+  },
+  {
+   "forum": "2387",
+   "stats": {
+    "file": "s/2387.tsv.gz",
+    "sha256": "f938d2929f30a6e27afb1eb6a16a536ca4a6240576dfd360da3d8feb9f62b02b",
+    "size": 1617909,
+    "count": 21217
+   },
+   "meta": {
+    "file": "m/2387.tsv.gz",
+    "sha256": "e5223c1d920f84361302e5ebb6ee02be946dee05b491d82a2abc055e1deff670",
+    "size": 6759452,
+    "count": 21211
+   },
+   "covers": {
+    "file": "c/2387.tsv.gz",
+    "sha256": "c70c29285e8ac065916a1b48785724003713c714c001f425793a1aa1967490a8",
+    "size": 561123,
+    "count": 19807
+   },
+   "details": {
+    "file": "d/2387.tsv.gz",
+    "sha256": "307bb1b086a6e037dde1cbd1b991f33b1391da71fc308c5654dc4a9c8c9e0209",
+    "size": 5756927,
+    "count": 21210
+   }
+  },
+  {
+   "forum": "661",
+   "stats": {
+    "file": "s/661.tsv.gz",
+    "sha256": "61dbe7c9130f3c6627fce31094c8286c7018d514c12bc01860a17cc2261f639f",
+    "size": 868484,
+    "count": 11032
+   },
+   "meta": {
+    "file": "m/661.tsv.gz",
+    "sha256": "dbddb55bbab29b1611c3e9bd96fe65056224d3c3ce5e6b064a7ea848ec262a5c",
+    "size": 3712546,
+    "count": 11030
+   },
+   "covers": {
+    "file": "c/661.tsv.gz",
+    "sha256": "02a3635290630f9c4c07d766e49606f3bacb75df76ee7fe1495a576035ab2118",
+    "size": 287948,
+    "count": 10352
+   },
+   "details": {
+    "file": "d/661.tsv.gz",
+    "sha256": "8668e8eba6ef920c9c9cee7f5a7883ee1b25c9f98788ed25e40ee9e3b13c5998",
+    "size": 3194216,
+    "count": 11030
+   }
+  },
+  {
+   "forum": "2348",
+   "stats": {
+    "file": "s/2348.tsv.gz",
+    "sha256": "112ffc7f0eff706902909c9b4b6ada1c3b3ea23d5f5d42ff210d1df71ba950bf",
+    "size": 74856,
+    "count": 783
+   },
+   "meta": {
+    "file": "m/2348.tsv.gz",
+    "sha256": "371467c3f80de6cfb64e8099d455f8ec75e2afbef70ba0f8ffbf4f51abe9e616",
+    "size": 241633,
+    "count": 783
+   },
+   "covers": {
+    "file": "c/2348.tsv.gz",
+    "sha256": "aeaed3a3e0c922b40646f55e7a35c66c40a4d527b9daa0a8087bdd2df7211657",
+    "size": 22728,
+    "count": 669
+   },
+   "details": {
+    "file": "d/2348.tsv.gz",
+    "sha256": "613728d0b2b343cd98093bae6002f5314ea1aff4529877ebe1b51710135df816",
+    "size": 192118,
+    "count": 780
+   }
+  },
+  {
+   "forum": "695",
+   "stats": {
+    "file": "s/695.tsv.gz",
+    "sha256": "a562b842c987a252bc048470f06c6915bb5de50a5fb16e663abe65a368474cf5",
+    "size": 54215,
+    "count": 674
+   },
+   "meta": {
+    "file": "m/695.tsv.gz",
+    "sha256": "6dbfdd7474441f48ac12a72086ff7eb3ea16d1ccea594c3b98de9b2cf4c1b85e",
+    "size": 186705,
+    "count": 674
+   },
+   "covers": {
+    "file": "c/695.tsv.gz",
+    "sha256": "07a08395facdd724441920181d005578772585e6ea15af469b14d0c011592b78",
+    "size": 17505,
+    "count": 531
+   },
+   "details": {
+    "file": "d/695.tsv.gz",
+    "sha256": "abdb9c934243a5df8ffff18f94f71cd5d3e58bc4ff3eb82787eb9363952ce5fb",
+    "size": 155179,
+    "count": 674
+   }
+  },
+  {
+   "forum": "399",
+   "stats": {
+    "file": "s/399.tsv.gz",
+    "sha256": "b065e95085fc9d5ac9b355195b40de1ad81553b1ed37b4a3bcad56e4418d3155",
+    "size": 640546,
+    "count": 8352
+   },
+   "meta": {
+    "file": "m/399.tsv.gz",
+    "sha256": "32dfb24d0e9d9b904185374a768327e14f91eb7a0f077a96deba30e0fef806d0",
+    "size": 2834894,
+    "count": 8352
+   },
+   "covers": {
+    "file": "c/399.tsv.gz",
+    "sha256": "b4284a9660fc13897c881cd403024e9e3613558168878ea56682310b8a4ffb39",
+    "size": 215778,
+    "count": 7985
+   },
+   "details": {
+    "file": "d/399.tsv.gz",
+    "sha256": "e63a992dcc4a833b9edb16e8e95a0e1461e8635dddafddd190ef7d9e22b9dcc8",
+    "size": 2504653,
+    "count": 8352
+   }
+  },
+  {
+   "forum": "402",
+   "stats": {
+    "file": "s/402.tsv.gz",
+    "sha256": "8d5255311833037ecd4331705ee0cae13bb0ca8b7cc70838b34c422414d470e5",
+    "size": 675330,
+    "count": 8922
+   },
+   "meta": {
+    "file": "m/402.tsv.gz",
+    "sha256": "d1db600273b0ebf2a6da3c80eefecd260d6c22996e1c85fdfbb18793fe98ee93",
+    "size": 2882026,
+    "count": 8919
+   },
+   "covers": {
+    "file": "c/402.tsv.gz",
+    "sha256": "55420e88c7240962eed58468b3735a3e9814e150126313f84cccf58fdd326c5e",
+    "size": 223480,
+    "count": 8088
+   },
+   "details": {
+    "file": "d/402.tsv.gz",
+    "sha256": "eaa2aa8f542b8a598dea02a8bf0984290823f223ff3cbee88ba2487982d419e2",
+    "size": 2539997,
+    "count": 8918
+   }
+  },
+  {
+   "forum": "467",
+   "stats": {
+    "file": "s/467.tsv.gz",
+    "sha256": "bfcd302c1d3d210d2ea8e8556d588fc748082cb8b8f103b6623f1a7f67c95da6",
+    "size": 608630,
+    "count": 8012
+   },
+   "meta": {
+    "file": "m/467.tsv.gz",
+    "sha256": "b3b8bf781e9435d98b736a16544dc2bd535cb64e9fd9ad2d7e436680eb059421",
+    "size": 2814331,
+    "count": 8011
+   },
+   "covers": {
+    "file": "c/467.tsv.gz",
+    "sha256": "f04d1b3c3c4a75c5109e62f2534ba504a3b5b89eea426ec49fca1f0836d3dbd6",
+    "size": 227839,
+    "count": 7795
+   },
+   "details": {
+    "file": "d/467.tsv.gz",
+    "sha256": "574327ad35fdaa8fd966a48c82ce153bff71b361bec4fce2baadee12a1dde16c",
+    "size": 2411578,
+    "count": 8011
+   }
+  },
+  {
+   "forum": "490",
+   "stats": {
+    "file": "s/490.tsv.gz",
+    "sha256": "174e7ff38b4031326bc4878ce5c63ebfe3926159ae0f79ca0abac487a9e72978",
+    "size": 468463,
+    "count": 5449
+   },
+   "meta": {
+    "file": "m/490.tsv.gz",
+    "sha256": "3ea205651b8cec0282c7d1ef03a9b13ff01ce316a3e589cb53561d421293fea4",
+    "size": 1683089,
+    "count": 5436
+   },
+   "covers": {
+    "file": "c/490.tsv.gz",
+    "sha256": "9f76f1e38483f42630cc44905b45b6af32d319bbe1483c5fc50c80f17480656d",
+    "size": 143534,
+    "count": 4878
+   },
+   "details": {
+    "file": "d/490.tsv.gz",
+    "sha256": "087cf4cbd97d8eef360a461f31f299d299201e74e7150bcd541c42cc11320571",
+    "size": 1412586,
+    "count": 5431
+   }
+  },
+  {
+   "forum": "499",
+   "stats": {
+    "file": "s/499.tsv.gz",
+    "sha256": "440b8e6e6e20c0d795c272996aa1cfc885e84bdbe238e2ab821cbd3085983545",
+    "size": 504044,
+    "count": 6670
+   },
+   "meta": {
+    "file": "m/499.tsv.gz",
+    "sha256": "f353e13458d5d3796552036a6e4bce8ce89d848d68417018cd297318ddf04d23",
+    "size": 2209845,
+    "count": 6667
+   },
+   "covers": {
+    "file": "c/499.tsv.gz",
+    "sha256": "fad1098f9c99260c0bc03c7cefc91141824b3444f3dc96d25b5a61ab6d94741b",
+    "size": 169184,
+    "count": 6193
+   },
+   "details": {
+    "file": "d/499.tsv.gz",
+    "sha256": "c9b694be1239b06da3debcaf5155134af1e43186742768d86f3354231eeee34b",
+    "size": 1922982,
+    "count": 6667
+   }
+  },
+  {
+   "forum": "2137",
+   "stats": {
+    "file": "s/2137.tsv.gz",
+    "sha256": "151c97b5cfe37ec158a3ad872499d34713b9b8c9ffc8c97f0295601d75015f61",
+    "size": 542395,
+    "count": 7085
+   },
+   "meta": {
+    "file": "m/2137.tsv.gz",
+    "sha256": "a9b0289adf4cc73ba28e97e67dbf368342d7c25d73eff1f96fb4601d90b9b287",
+    "size": 2456881,
+    "count": 7083
+   },
+   "covers": {
+    "file": "c/2137.tsv.gz",
+    "sha256": "115736e89f31e8c41b5ce31a169a0769bd861eb42eafa0debd8df07b3072f02c",
+    "size": 182934,
+    "count": 6594
+   },
+   "details": {
+    "file": "d/2137.tsv.gz",
+    "sha256": "00e8bc965a1b467f0aefec2d0dd62bd983a7a8714984e77b7721da5be27d1291",
+    "size": 2114444,
+    "count": 7083
+   }
+  },
+  {
+   "forum": "2127",
+   "stats": {
+    "file": "s/2127.tsv.gz",
+    "sha256": "45451c704485fbc62d36078ad08ed5295811c47f3a55f42bb9ac6332b24a211a",
+    "size": 81926,
+    "count": 1188
+   },
+   "meta": {
+    "file": "m/2127.tsv.gz",
+    "sha256": "a62f0f75da7cd8a173be95664052a64b84a2ef39b2acc4c087dfc33922566a62",
+    "size": 327906,
+    "count": 1187
+   },
+   "covers": {
+    "file": "c/2127.tsv.gz",
+    "sha256": "1c52d656918e806abc59efbd4906f0993bc7bea81712c4bb2f0ab878c41846ed",
+    "size": 33852,
+    "count": 1155
+   },
+   "details": {
+    "file": "d/2127.tsv.gz",
+    "sha256": "6650d87f7623dce5c9f51cc27fac2c922356499836e8bb65747609afab92dd88",
+    "size": 262931,
+    "count": 1187
+   }
+  },
+  {
+   "forum": "2325",
+   "stats": {
+    "file": "s/2325.tsv.gz",
+    "sha256": "f85273a15e0c11663c1b05748e62de996d96ddc3f273258db86181913af4dbb2",
+    "size": 123640,
+    "count": 1460
+   },
+   "meta": {
+    "file": "m/2325.tsv.gz",
+    "sha256": "5e5fa315cd3d255ae5fbd72a3f91a309596465cd1e44eaa172274c4c7ab810d5",
+    "size": 412217,
+    "count": 1460
+   },
+   "covers": {
+    "file": "c/2325.tsv.gz",
+    "sha256": "ad9f491ebedc7df545d2457a3f1ef8937ff53616f193d0a9c2fb01475594f4f9",
+    "size": 35108,
+    "count": 1058
+   },
+   "details": {
+    "file": "d/2325.tsv.gz",
+    "sha256": "580fc6487a606b75a535acbf0d380136eaef5abc83c37c8cb1b4d132aef7181d",
+    "size": 339446,
+    "count": 1456
+   }
+  },
+  {
+   "forum": "2342",
+   "stats": {
+    "file": "s/2342.tsv.gz",
+    "sha256": "dd9477fa4f55d46f82ab91f8b720d494a4691edbb334b0f7f63b813c82f37af9",
+    "size": 7917,
+    "count": 83
+   },
+   "meta": {
+    "file": "m/2342.tsv.gz",
+    "sha256": "ea008f4aa7d150e565a33d830d87d58774d9b9bf7868451ad0bc7440ded87ad0",
+    "size": 23183,
+    "count": 83
+   },
+   "covers": {
+    "file": "c/2342.tsv.gz",
+    "sha256": "fda07c4955c3740efd3d15c7e02ab150858fd514a08f040b4d076897c18d838c",
+    "size": 2363,
+    "count": 60
+   },
+   "details": {
+    "file": "d/2342.tsv.gz",
+    "sha256": "3876ab2fd36d506036c279d1ce88d940a1f2e3570296e5837ab7614adb4f9991",
+    "size": 18499,
+    "count": 83
+   }
+  },
+  {
+   "forum": "530",
+   "stats": {
+    "file": "s/530.tsv.gz",
+    "sha256": "c703f1d4a3908e870e4022824b38a8bdc0605386d1cb5fbfa9614781be989a9c",
+    "size": 39045,
+    "count": 440
+   },
+   "meta": {
+    "file": "m/530.tsv.gz",
+    "sha256": "e8b0f669f985e6046a2777227986f2a6ced8bd7285c1a5a71d90a827b359bf73",
+    "size": 139167,
+    "count": 440
+   },
+   "covers": {
+    "file": "c/530.tsv.gz",
+    "sha256": "69692f7813e131e36197e82828a71cb5fd998804d03e7c4601bd0fdefba578c9",
+    "size": 11960,
+    "count": 357
+   },
+   "details": {
+    "file": "d/530.tsv.gz",
+    "sha256": "40ad1252df31cdb65fcd66d13ec0053f69cfde1d42b1adfa8163c6ed21e65fbc",
+    "size": 116113,
+    "count": 438
+   }
+  },
+  {
+   "forum": "2152",
+   "stats": {
+    "file": "s/2152.tsv.gz",
+    "sha256": "6c986046cfc1797a68fa4c90140304b344894dad376d2f4908b94f3c61e48034",
+    "size": 86162,
+    "count": 1018
+   },
+   "meta": {
+    "file": "m/2152.tsv.gz",
+    "sha256": "c527798e3cbf17e315908dfeae197af0a352164326b5ce4c68865267cfd54b32",
+    "size": 319318,
+    "count": 1018
+   },
+   "covers": {
+    "file": "c/2152.tsv.gz",
+    "sha256": "ae8d72b49fe8f0e8050b23d5132330a4eb7a4e7f654a55bd092195410f3b5644",
+    "size": 26798,
+    "count": 825
+   },
+   "details": {
+    "file": "d/2152.tsv.gz",
+    "sha256": "c7c1b6d2fdbefd5e12db18a3b66306e9374e4c43bf7b9a7b2ff8b9277014227a",
+    "size": 263997,
+    "count": 1018
+   }
+  },
+  {
+   "forum": "1350",
+   "stats": {
+    "file": "s/1350.tsv.gz",
+    "sha256": "8e1df5e0341d20f155c629b772194626d26e3903d15b709ce2baeaf8ea07972a",
+    "size": 64834,
+    "count": 694
+   },
+   "meta": {
+    "file": "m/1350.tsv.gz",
+    "sha256": "5a45962e14ac74db6844f863ea4a700bf2f37472a2323afd7787c771f4a587e8",
+    "size": 229816,
+    "count": 694
+   },
+   "covers": {
+    "file": "c/1350.tsv.gz",
+    "sha256": "b1a8e886cf939c14f2a2051f0e71f53a9a83f36283d59e610bfe77b942fdf5e1",
+    "size": 16990,
+    "count": 495
+   },
+   "details": {
+    "file": "d/1350.tsv.gz",
+    "sha256": "2171774f0ce8bfa272d2ad4015b9615a0d907ec2f70c5314c014a62eef159208",
+    "size": 191357,
+    "count": 692
+   }
+  },
+  {
+   "forum": "403",
+   "stats": {
+    "file": "s/403.tsv.gz",
+    "sha256": "0b752754b3c29cd2af28a6870c76fba2f2551d916efb0519e3bd9f6ef046137c",
+    "size": 224597,
+    "count": 2399
+   },
+   "meta": {
+    "file": "m/403.tsv.gz",
+    "sha256": "80ab4b0cf6cd941d96dda159db32eb37668a4923e83a74579cd76a6ab7e206f4",
+    "size": 819810,
+    "count": 2399
+   },
+   "covers": {
+    "file": "c/403.tsv.gz",
+    "sha256": "3b40db6b530e9890dbc2509c6f11338e31b64d97d402d48996d349f031d9c2fb",
+    "size": 66400,
+    "count": 2128
+   },
+   "details": {
+    "file": "d/403.tsv.gz",
+    "sha256": "9b831a79262661dc5f35c00a4d9a41a2e6f2b165cb85e9f92fcc185a4b6d3523",
+    "size": 694001,
+    "count": 2399
+   }
+  },
+  {
+   "forum": "1279",
+   "stats": {
+    "file": "s/1279.tsv.gz",
+    "sha256": "495083f9053a93f50b6b8ff9ae2f20bc26548a0739e5374ef28ff0c53141b1f1",
+    "size": 64990,
+    "count": 570
+   },
+   "meta": {
+    "file": "m/1279.tsv.gz",
+    "sha256": "69ce5d455d98ee604c2452efc57574a3f0f7f5d5f38db5f9dbe6799014cbc0d5",
+    "size": 112816,
+    "count": 568
+   },
+   "covers": {
+    "file": "c/1279.tsv.gz",
+    "sha256": "31efb13a391e395145ca15f1c61979fd122a7400566d6d4447c08754d71655bc",
+    "size": 16711,
+    "count": 490
+   },
+   "details": {
+    "file": "d/1279.tsv.gz",
+    "sha256": "1b77e4720e4b0e7b75071f7f9fc485d11f888cd2cbb711228e7e029743f8fd55",
+    "size": 69254,
+    "count": 566
+   }
+  },
+  {
+   "forum": "716",
+   "stats": {
+    "file": "s/716.tsv.gz",
+    "sha256": "b6e27130a18ab5d9dd9b6f95a7524702b3092e2dfc98c83235468ff3d2f09f53",
+    "size": 93816,
+    "count": 999
+   },
+   "meta": {
+    "file": "m/716.tsv.gz",
+    "sha256": "71a41b26d641cb7e0e727c3fc0c74f6b76099a41cf7f243ab468631bde530fad",
+    "size": 344569,
+    "count": 999
+   },
+   "covers": {
+    "file": "c/716.tsv.gz",
+    "sha256": "748f65a0d77b0901d50bd07949025197295a2d0dfc19d53702ea1cfb1e5db45d",
+    "size": 25388,
+    "count": 757
+   },
+   "details": {
+    "file": "d/716.tsv.gz",
+    "sha256": "af908c661176a4317b3b0f0529c62ad64b4f93ab5953574aa0eb3ef40ae788d8",
+    "size": 288119,
+    "count": 997
+   }
+  },
+  {
+   "forum": "2165",
+   "stats": {
+    "file": "s/2165.tsv.gz",
+    "sha256": "a773ebd9dc2a3413b896337ad7d32d4e4b58f2a6e7f7ae7b9ed7ab54500c22e2",
+    "size": 244785,
+    "count": 2491
+   },
+   "meta": {
+    "file": "m/2165.tsv.gz",
+    "sha256": "6b61125b54139cb6506b208393d4d3f6a6797ccdc3411aabc70313562c573f5f",
+    "size": 916471,
+    "count": 2491
+   },
+   "covers": {
+    "file": "c/2165.tsv.gz",
+    "sha256": "bae71b94243ba06888255c112297a0f84193231111f15a7836f720321955fa0e",
+    "size": 72042,
+    "count": 2332
+   },
+   "details": {
+    "file": "d/2165.tsv.gz",
+    "sha256": "c5f3f9e3bb674e7d6179fd851c79a6a32e9961527fdd1fa974b2a1ad46a142de",
+    "size": 769774,
+    "count": 2490
+   }
+  },
+  {
+   "forum": "401",
+   "stats": {
+    "file": "s/401.tsv.gz",
+    "sha256": "bd7e07c616d78410528bbef826f09674f07d45c58782d76f5037ee8650b08c1d",
+    "size": 38563,
+    "count": 416
+   },
+   "meta": {
+    "file": "m/401.tsv.gz",
+    "sha256": "bf4c83dbb5f03051451eac3a2c3f99f9606a4fda081da1adbf5b6ea685009028",
+    "size": 135048,
+    "count": 416
+   },
+   "covers": {
+    "file": "c/401.tsv.gz",
+    "sha256": "50278d852e1c06d4d5a82ca872fd559f7ea8e4b0a69cad5ad78212f7a34053b0",
+    "size": 9935,
+    "count": 322
+   },
+   "details": {
+    "file": "d/401.tsv.gz",
+    "sha256": "78827f264da8fb7b33577f67556cd5a064f3816c2d6b80248e7b8467bb867c51",
+    "size": 112513,
+    "count": 415
+   }
+  },
+  {
+   "forum": "r11",
+   "stats": {
+    "file": "s/r11.tsv.gz",
+    "sha256": "e2bc5354b4af912f9399743d2d9a81249e8799a776768cf605f81a556aa8d8ac",
+    "size": 1376670,
+    "count": 21122
+   },
+   "meta": {
+    "file": "m/r11.tsv.gz",
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "size": 20,
+    "count": 0
+   }
+  }
+ ],
+ "rutor": {
+  "cursor": 535,
+  "pages": 556,
+  "count": 21122
+ }
+}
